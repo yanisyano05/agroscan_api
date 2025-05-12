@@ -54,6 +54,8 @@ INSTALLED_APPS = [
     'rest_framework_simplejwt.token_blacklist',
     'plantes',
     'auth_app',
+    'garden_app',
+    'diagnostic_app',
     'rest_framework',
     'rest_framework_simplejwt',
     
