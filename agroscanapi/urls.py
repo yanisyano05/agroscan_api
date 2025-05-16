@@ -1,26 +1,17 @@
-"""
-URL configuration for agroscanapi project.
-
-The `urlpatterns` list routes URLs to views. For more information please see:
-    https://docs.djangoproject.com/en/5.2/topics/http/urls/
-Examples:
-Function views
-    1. Add an import:  from my_app import views
-    2. Add a URL to urlpatterns:  path('', views.home, name='home')
-Class-based views
-    1. Add an import:  from other_app.views import Home
-    2. Add a URL to urlpatterns:  path('', Home.as_view(), name='home')
-Including another URLconf
-    1. Import the include() function: from django.urls import include, path
-    2. Add a URL to urlpatterns:  path('blog/', include('blog.urls'))
-"""
 from django.contrib import admin
 from django.urls import include, path
+from django.conf.urls.static import static
+from agroscanapi import settings
 
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('api/auth/', include('auth_app.urls')),
     path('api/plantes/', include('plantes.urls')),
     path('api/garden/', include('garden_app.urls')),
-    path('api/diagnostic/', include('diagnostic_app.urls')),
-]
+    path('api/diagnostics/', include('diagnostic_app.urls')),
+    path('api/diseases/', include('disease_app.urls')),
+    path('api/predictions/', include('prediction_app.urls')),
+    path('api/plant-images/', include('plantimage_app.urls')),
+    path('api/treatments/', include('treatment_app.urls')),
+] + static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
+

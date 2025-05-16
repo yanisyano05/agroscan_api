@@ -4,4 +4,9 @@ from .models import Diagnostic
 class DiagnosticSerializer(serializers.ModelSerializer):
     class Meta:
         model = Diagnostic
-        fields = '__all__'
+        fields = [
+            'id', 'user', 'user_plant', 'disease_name',
+            'symptom_description', 'severity', 'recommendation',
+            'image', 'created_at'
+        ]
+        read_only_fields = ['user', 'created_at']

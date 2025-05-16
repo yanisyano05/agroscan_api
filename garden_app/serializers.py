@@ -1,15 +1,14 @@
 from rest_framework import serializers
-from .models import Plant, UserPlant
+from .models import Garden, UserPlant
 
-class PlantSerializer(serializers.ModelSerializer):
+class GardenSerializer(serializers.ModelSerializer):
     class Meta:
-        model = Plant
-        fields = ['id', 'name', 'category']
+        model = Garden
+        fields = ['id', 'user', 'name', 'location']
+        read_only_fields = ['user']
 
 class UserPlantSerializer(serializers.ModelSerializer):
-    plant_detail = PlantSerializer(source='plant', read_only=True)
-
     class Meta:
         model = UserPlant
-        fields = ['id', 'plant', 'plant_detail', 'nickname', 'date_added']
-        read_only_fields = ['date_added']
+        fields = ['id', 'user', 'garden', 'plant', 'nickname', 'date_added']
+        read_only_fields = ['user', 'date_added']

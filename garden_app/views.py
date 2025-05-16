@@ -1,11 +1,25 @@
 from rest_framework import generics, permissions
-from .models import Plant, UserPlant
-from .serializers import PlantSerializer, UserPlantSerializer
+from .models import Garden, UserPlant
+from .serializers import GardenSerializer, UserPlantSerializer
+from plantes.models import Plante
 
-class PlantListView(generics.ListAPIView):
-    queryset = Plant.objects.all()
-    serializer_class = PlantSerializer
-    permission_classes = [permissions.AllowAny]
+class GardenListCreateView(generics.ListCreateAPIView):
+    queryset = Garden.objects.all()
+    serializer_class = GardenSerializer
+    permission_classes = [permissions.IsAuthenticated]
+
+    def get_queryset(self):
+        return Garden.objects.filter(user=self.request.user)
+
+    def perform_create(self, serializer):
+        serializer.save(user=self.request.user)
+
+class GardenDetailView(generics.RetrieveUpdateDestroyAPIView):
+    serializer_class = GardenSerializer
+    permission_classes = [permissions.IsAuthenticated]
+
+    def get_queryset(self):
+        return Garden.objects.filter(user=self.request.user)
 
 class UserPlantListCreateView(generics.ListCreateAPIView):
     serializer_class = UserPlantSerializer

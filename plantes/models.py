@@ -3,6 +3,7 @@ from django.contrib.auth import get_user_model
 
 User = get_user_model()
 
+
 class Categorie(models.Model):
     nom = models.CharField(max_length=100, unique=True)
 
