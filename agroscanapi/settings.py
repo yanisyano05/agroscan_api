@@ -56,6 +56,7 @@ INSTALLED_APPS = [
     'plantes',
     'plantimage_app',
     'auth_app',
+    'weather',
     'garden_app',
     'diagnostic_app',
     'prediction_app',
@@ -63,6 +64,7 @@ INSTALLED_APPS = [
     'treatment_app',
     'rest_framework',
     'rest_framework_simplejwt',
+    'scan_app'
 ]
 
 MIDDLEWARE = [

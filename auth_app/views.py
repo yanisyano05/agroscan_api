@@ -33,7 +33,8 @@ class ProfileView(APIView):
         return Response({
             "id": user.id,
             "username": user.username,
-            "email": user.email
+            "email": user.email,
+            "phone_number": user.phone_number
         })
         
 class LogoutView(APIView):

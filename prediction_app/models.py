@@ -22,3 +22,13 @@ class Prediction(models.Model):
 
     def __str__(self):
         return f"{self.user.username} - {self.user_plant.plant.name} - {self.status}"
+    
+class Identify(models.Model):
+    user = models.ForeignKey('auth_app.User', on_delete=models.CASCADE)
+    plant_name = models.CharField(max_length=255)
+    is_healthy = models.BooleanField()
+    created_at = models.DateTimeField(auto_now_add=True)
+
+    def __str__(self):
+        return f"{self.plant_name} - {'Saine' if self.is_healthy else 'Malade'}"
+

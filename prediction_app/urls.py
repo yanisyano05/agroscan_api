@@ -1,6 +1,6 @@
 from django.urls import path
-from .views import PredictionCreateView
+from .views import PredictDiseaseView, PredictionCreateView
 
 urlpatterns = [
-    path('', PredictionCreateView.as_view(), name='prediction-create'),
+    path('predict/', PredictDiseaseView.as_view(), name='predict-disease'),
 ]

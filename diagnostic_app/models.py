@@ -15,7 +15,7 @@ class Diagnostic(models.Model):
     user_plant = models.ForeignKey(UserPlant, on_delete=models.CASCADE, related_name='diagnostics')
     disease_name = models.CharField(max_length=255)
     symptom_description = models.TextField()
-    severity = models.CharField(max_length=10, choices=SEVERITY_CHOICES)
+    severity = models.CharField(max_length=10)
     recommendation = models.TextField(blank=True, null=True)
     image = models.ImageField(upload_to='diagnostic_images/', blank=True, null=True)
     created_at = models.DateTimeField(auto_now_add=True)

@@ -1,0 +1,158 @@
+[
+  {
+    "maladie": "Apple_scab",
+    "description": "La tavelure du pommier est une maladie fongique courante causée par Venturia inaequalis. Elle affecte les feuilles, les fleurs, les fruits et les rameaux, entraînant l'apparition de taches sombres, veloutées et déformant les fruits, ce qui réduit leur qualité commerciale."
+  },
+  {
+    "maladie": "Apple_black_rot",
+    "description": "La pourriture noire du pommier est une maladie fongique due à Botryosphaeria obtusa. Elle provoque des taches foliaires 'œil de grenouille', des chancres sur les branches et une pourriture rapide des fruits qui deviennent noirs et momifiés sur l'arbre."
+  },
+  {
+    "maladie": "Apple_cedar_apple_rust",
+    "description": "La rouille des pommiers et des cèdres est une maladie fongique bicellulaire causée par Gymnosporangium juniperi-virginianae. Elle se manifeste par des taches jaune-orange sur les feuilles de pommier et nécessite la présence de cèdres (genévriers) comme hôte alternatif pour compléter son cycle de vie."
+  },
+  {
+    "maladie": "Apple_healthy",
+    "description": "Cette classification indique que le pommier examiné ne présente aucun signe visible de maladie ou de stress. La plante est en bonne santé, avec un feuillage, des branches et des fruits normaux."
+  },
+  {
+    "maladie": "Background_without_diseases",
+    "description": "Cette catégorie représente une image qui ne contient pas de plante ou qui est principalement composée d'éléments d'arrière-plan sans aucun signe de maladie végétale. Il s'agit d'une image sans intérêt pour le diagnostic des maladies des plantes."
+  },
+  {
+    "maladie": "Blueberry_healthy",
+    "description": "Cette classification indique que le plant de myrtille examiné est en bonne santé, sans aucun signe visible de maladie, de carence nutritionnelle ou de stress. Le feuillage et les fruits sont normaux."
+  },
+  {
+    "maladie": "Cherry_(sour)_powdery_mildew",
+    "description": "L'oïdium du cerisier (acide) est une maladie fongique caractérisée par un revêtement blanc et poudreux sur les feuilles, les pousses et parfois les fruits. Il peut entraîner une déformation des feuilles et un affaiblissement de l'arbre."
+  },
+  {
+    "maladie": "Cherry_(sour)_healthy",
+    "description": "Cette classification indique que le cerisier (acide) examiné est en bonne santé, ne présentant aucun signe visible de maladie, de carence ou de stress. L'arbre montre une croissance normale et un feuillage sain."
+  },
+  {
+    "maladie": "Corn_(maize)_Cercospora_leaf_spot_Gray_leaf_spot",
+    "description": "La cercosporiose (Gray Leaf Spot) du maïs est une maladie fongique causée par Cercospora zeae-maydis. Elle provoque de longues taches rectangulaires, grises ou bronzées, sur les feuilles, qui peuvent s'étendre et entraîner une nécrose importante du feuillage et des pertes de rendement."
+  },
+  {
+    "maladie": "Corn_(maize)_common_rust_",
+    "description": "La rouille commune du maïs est une maladie fongique due à Puccinia sorghi. Elle se caractérise par l'apparition de petites pustules sur les feuilles, souvent orange-brun, qui libèrent des spores poudreuses. Des infections sévères peuvent réduire la photosynthèse et le rendement."
+  },
+  {
+    "maladie": "Corn_(maize)_northern_leaf_blight",
+    "description": "La pourriture des feuilles du Nord (Northern Leaf Blight) du maïs est causée par le champignon Exserohilum turcicum. Elle se manifeste par de grandes lésions gris-vert en forme de cigare sur les feuilles, qui peuvent rapidement nécroser de grandes surfaces foliaires, impactant le rendement."
+  },
+  {
+    "maladie": "Corn_(maize)_healthy",
+    "description": "Cette classification indique que le plant de maïs examiné est en bonne santé, sans aucun signe visible de maladie, de carence ou de stress. La plante présente un feuillage vigoureux et une croissance normale."
+  },
+  {
+    "maladie": "Grape_black_rot",
+    "description": "La pourriture noire de la vigne est une maladie fongique causée par Guignardia bidwellii. Elle affecte les feuilles, les sarments et surtout les grappes, où elle provoque une pourriture rapide et la momification des baies, qui deviennent noires et ridées."
+  },
+  {
+    "maladie": "Grape_Esca_(black_measles)",
+    "description": "L'Esca de la vigne est un complexe de maladies du bois causé par plusieurs champignons. Elle entraîne des symptômes foliaires caractéristiques (rayures tigrées), le dessèchement des baies et parfois la mort subite des ceps, impactant gravement la production."
+  },
+  {
+    "maladie": "Grape_leaf_blight_(Isariopsis_leaf_spot)",
+    "description": "L'Isariopsis leaf spot est une maladie fongique de la vigne qui provoque des taches angulaires sombres sur les feuilles, souvent entourées d'un halo jaune. Une moisissure grise peut être visible sur le dessous des feuilles, entraînant une défoliation prématurée."
+  },
+  {
+    "maladie": "Grape_healthy",
+    "description": "Cette classification indique que la vigne examinée est en bonne santé, ne présentant aucun signe visible de maladie, de carence ou de stress. Le feuillage est vert et les grappes sont bien formées."
+  },
+  {
+    "maladie": "Orange_Haunglongbing_(Citrus_greening)",
+    "description": "Le Huanglongbing (HLB) ou 'Greening' des agrumes est une maladie bactérienne dévastatrice transmise par des psylles. Elle provoque un jaunissement asymétrique des feuilles, des fruits petits, déformés et amers, et le déclin progressif et la mort de l'arbre."
+  },
+  {
+    "maladie": "Peach_bacterial_spot",
+    "description": "La tache bactérienne du pêcher est causée par Xanthomonas arboricola pv. pruni. Elle se manifeste par des taches angulaires sur les feuilles qui peuvent se nécroser et tomber ('shot-hole'), ainsi que des lésions et des fissures sur les fruits, affectant leur qualité."
+  },
+  {
+    "maladie": "Peach_healthy",
+    "description": "Cette classification indique que le pêcher examiné est en bonne santé, sans aucun signe visible de maladie, de carence ou de stress. L'arbre présente un feuillage sain, des branches robustes et une bonne production de fruits."
+  },
+  {
+    "maladie": "Pepper,_bell_bacterial_spot",
+    "description": "La tache bactérienne du poivron est une maladie causée par des bactéries du genre Xanthomonas. Elle entraîne des taches gorgées d'eau sur les feuilles, qui deviennent nécrotiques, ainsi que des lésions verruqueuses sur les fruits, réduisant leur valeur commerciale."
+  },
+  {
+    "maladie": "Pepper,_bell_healthy",
+    "description": "Cette classification indique que le plant de poivron examiné est en bonne santé, ne présentant aucun signe visible de maladie, de carence ou de stress. La plante est vigoureuse avec un feuillage sain et des fruits bien formés."
+  },
+  {
+    "maladie": "Potato_early_blight",
+    "description": "Le mildiou précoce de la pomme de terre est une maladie fongique causée par Alternaria solani. Il provoque des taches foliaires concentriques ('cible') sur les feuilles inférieures et peut également affecter les tiges et les tubercules, entraînant des pertes de rendement."
+  },
+  {
+    "maladie": "Potato_late_blight",
+    "description": "Le mildiou tardif de la pomme de terre est une maladie dévastatrice causée par Phytophthora infestans. Il se caractérise par de grandes taches gorgées d'eau sur les feuilles, une moisissure blanche sur le dessous et une pourriture rapide des tubercules, pouvant détruire une récolte en peu de temps."
+  },
+  {
+    "maladie": "Potato_healthy",
+    "description": "Cette classification indique que le plant de pomme de terre examiné est en bonne santé, sans aucun signe visible de maladie, de carence ou de stress. Le feuillage est vert et les tubercules sont sains."
+  },
+  {
+    "maladie": "Raspberry_healthy",
+    "description": "Cette classification indique que le framboisier examiné est en bonne santé, ne présentant aucun signe visible de maladie, de carence ou de stress. La plante est vigoureuse, avec des cannes saines et une bonne production de fruits."
+  },
+  {
+    "maladie": "Soybean_healthy",
+    "description": "Cette classification indique que le plant de soja examiné est en bonne santé, sans aucun signe visible de maladie, de carence ou de stress. La plante présente un feuillage luxuriant et une croissance normale."
+  },
+  {
+    "maladie": "Squash_powdery_mildew",
+    "description": "L'oïdium de la courge est une maladie fongique très courante qui se manifeste par un revêtement blanc et poudreux sur les feuilles, les tiges et les pétioles. Il peut affaiblir la plante, réduire la photosynthèse et la taille des fruits."
+  },
+  {
+    "maladie": "Strawberry_leaf_scorch",
+    "description": "La brûlure des feuilles du fraisier est une maladie fongique causée par Diplocarpon earlianum. Elle se caractérise par des taches pourpres irrégulières sur les feuilles qui s'agrandissent et peuvent donner l'impression que le feuillage a été 'brûlé', entraînant une défoliation prématurée."
+  },
+  {
+    "maladie": "Strawberry_healthy",
+    "description": "Cette classification indique que le fraisier examiné est en bonne santé, ne présentant aucun signe visible de maladie, de carence ou de stress. La plante est vigoureuse, avec un feuillage sain et des fruits bien développés."
+  },
+  {
+    "maladie": "Tomato_bacterial_spot",
+    "description": "La tache bactérienne de la tomate est causée par des bactéries du genre Xanthomonas. Elle provoque des taches sombres et gorgées d'eau sur les feuilles et les fruits, qui peuvent devenir verruqueuses et croûteuses, entraînant une défoliation et des pertes de récolte."
+  },
+  {
+    "maladie": "Tomato_Early_blight",
+    "description": "Le mildiou précoce de la tomate est une maladie fongique due à Alternaria solani. Elle est caractérisée par des taches foliaires circulaires avec des anneaux concentriques ('cibles') et un halo jaune, affectant principalement les feuilles inférieures, les tiges et parfois les fruits."
+  },
+  {
+    "maladie": "Tomato_Late_blight",
+    "description": "Le mildiou tardif de la tomate est une maladie fongique très destructive causée par Phytophthora infestans. Elle se manifeste par de grandes taches sombres et gorgées d'eau sur les feuilles et les tiges, souvent avec une moisissure blanche sur le dessous, et provoque une pourriture rapide des fruits."
+  },
+  {
+    "maladie": "Tomato_Leaf_Mold",
+    "description": "La cladosporiose (Leaf Mold) de la tomate est une maladie fongique causée par Passalora fulva. Elle se développe en conditions d'humidité élevée, provoquant des taches jaune pâle sur le dessus des feuilles et une moisissure veloutée vert-olive ou brune sur le dessous."
+  },
+  {
+    "maladie": "Tomato_Septoria_leaf_spot",
+    "description": "La septoriose de la tomate est une maladie fongique due à Septoria lycopersici. Elle est reconnaissable par de petites taches circulaires avec un centre grisâtre et une bordure sombre, souvent parsemées de minuscules points noirs. Elle peut entraîner une défoliation sévère."
+  },
+  {
+    "maladie": "Tomato_Spider_mites_Two-spotted_spider_mite",
+    "description": "Les tétranyques à deux points sont de minuscules acariens qui se nourrissent du dessous des feuilles, provoquant de petits points jaunes ou blancs (piqûres) et un aspect bronzé ou grisâtre du feuillage. En cas d'infestation sévère, de fines toiles d'araignée peuvent être visibles."
+  },
+  {
+    "maladie": "Tomato_Target_Spot",
+    "description": "La tache cible de la tomate est une maladie fongique causée par Corynespora cassiicola. Elle se caractérise par des taches foliaires circulaires avec des anneaux concentriques bien définis et un halo jaune, et peut également affecter les tiges et les fruits, créant des lésions enfoncées."
+  },
+  {
+    "maladie": "Tomato_Tomato_mosaic_virus",
+    "description": "Le virus de la mosaïque de la tomate (ToMV) est une maladie virale qui provoque un motif en mosaïque (alternance de zones vert clair et vert foncé) sur les feuilles, des déformations foliaires, un ralentissement de la croissance et des fruits de mauvaise qualité."
+  },
+  {
+    "maladie": "Tomato_Tomato_Yellow_Leaf_Curl_Virus",
+    "description": "Le virus de l'enroulement jaune de la feuille de tomate (TYLCV) est une maladie virale transmise par les aleurodes. Il entraîne un jaunissement et un recroquevillement sévère des feuilles vers le haut, un nanisme de la plante, et une forte réduction ou absence de production de fruits."
+  },
+  {
+    "maladie": "Tomato_healthy",
+    "description": "Cette classification indique que le plant de tomate examiné est en bonne santé, sans aucun signe visible de maladie, de carence ou de stress. La plante présente un feuillage luxuriant, des tiges robustes et des fruits sains."
+  }
+]

@@ -1,0 +1,13 @@
+{% extends "admin/base_site.html" %} {% block content %}
+<h1>Ajouter des images à {{ disease.name }}</h1>
+<form method="post" enctype="multipart/form-data">
+  {% csrf_token %}
+  <label for="id_images">Ajouter des images :</label>
+  <input type="file" name="images" id="id_images" multiple />
+  <button type="submit">Envoyer</button>
+  <a href="{% url 'admin:add-disease-images' disease.id %}"
+    >Ajouter des images</a
+  >
+</form>
+
+{% endblock %}

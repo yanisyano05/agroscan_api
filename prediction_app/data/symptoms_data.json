@@ -1,0 +1,353 @@
+[
+  {
+    "maladie": "Apple_scab",
+    "symptomes": [
+      "Taches foliaires vert olive et veloutées",
+      "Déformation et cloques sur les feuilles",
+      "Taches croûteuses et liégeuses sur les fruits",
+      "Développement de fissures sur les fruits affectés"
+    ]
+  },
+  {
+    "maladie": "Apple_black_rot",
+    "symptomes": [
+      "Taches circulaires brunes sur les feuilles (frog-eye)",
+      "Lésions pourpres à noires sur les branches et le tronc",
+      "Pourriture noire et molle sur les fruits",
+      "Momification des fruits affectés"
+    ]
+  },
+  {
+    "maladie": "Apple_cedar_apple_rust",
+    "symptomes": [
+      "Petites taches jaune-orangé sur les feuilles",
+      "Taches orange vif avec points noirs sur le dessous des feuilles",
+      "Déformations des fruits",
+      "Structures gélatineuses et orange sur les cèdres hôtes (galles)"
+    ]
+  },
+  {
+    "maladie": "Apple_healthy",
+    "symptomes": [
+      "Feuilles vertes et uniformes",
+      "Absence de taches ou décolorations sur les feuilles",
+      "Fruits fermes et sans défauts visibles",
+      "Plante avec une croissance vigoureuse"
+    ]
+  },
+  {
+    "maladie": "Background_without_diseases",
+    "symptomes": [
+      "Aucun signe de plante visible",
+      "Présence d'éléments d'arrière-plan uniquement",
+      "Texture ou couleur de sol, ciel, ou objets inanimés",
+      "Absence de feuillage ou de structure végétale"
+    ]
+  },
+  {
+    "maladie": "Blueberry_healthy",
+    "symptomes": [
+      "Feuilles vertes, lisses et non endommagées",
+      "Absence de taches ou de décolorations foliaires",
+      "Baies uniformes et sans marques",
+      "Plante avec une croissance robuste"
+    ]
+  },
+  {
+    "maladie": "Cherry_(sour)_powdery_mildew",
+    "symptomes": [
+      "Revêtement poudreux blanc sur les feuilles",
+      "Feuilles déformées ou recroquevillées",
+      "Croissance ralentie de la plante",
+      "Présence du champignon sur les jeunes pousses"
+    ]
+  },
+  {
+    "maladie": "Cherry_(sour)_healthy",
+    "symptomes": [
+      "Feuilles vertes et saines",
+      "Absence de taches ou de poudre sur les feuilles",
+      "Fruits brillants et non endommagés",
+      "Arbre vigoureux et productif"
+    ]
+  },
+  {
+    "maladie": "Corn_(maize)_Cercospora_leaf_spot_Gray_leaf_spot",
+    "symptomes": [
+      "Longues taches rectangulaires grises sur les feuilles",
+      "Lésions limitées par les nervures foliaires",
+      "Développement de moisissure sombre sur les taches par temps humide",
+      "Jaunissement et mort des feuilles inférieures"
+    ]
+  },
+  {
+    "maladie": "Corn_(maize)_common_rust_",
+    "symptomes": [
+      "Petites pustules orange-brun sur les deux côtés des feuilles",
+      "Pustules dispersées ou en bandes",
+      "Les pustules libèrent une poudre orange (spores)",
+      "Décoloration jaune autour des pustules"
+    ]
+  },
+  {
+    "maladie": "Corn_(maize)_northern_leaf_blight",
+    "symptomes": [
+      "Grandes lésions gris-vert en forme de cigare sur les feuilles",
+      "Lésions pouvant atteindre 15 cm de long",
+      "Tissus foliaires jaunissent et meurent autour des lésions",
+      "Apparition de taches sur les épis en cas d'infection sévère"
+    ]
+  },
+  {
+    "maladie": "Corn_(maize)_healthy",
+    "symptomes": [
+      "Feuilles d'un vert vif et sans taches",
+      "Tiges robustes et droites",
+      "Épis bien formés et remplis",
+      "Croissance uniforme et vigoureuse de la plante"
+    ]
+  },
+  {
+    "maladie": "Grape_black_rot",
+    "symptomes": [
+      "Petites taches rondes brun-rouge sur les feuilles",
+      "Lésions allongées et noires sur les sarments",
+      "Fruits momifiés et ridés, virant au noir",
+      "Présence de petits points noirs sur les taches et les fruits"
+    ]
+  },
+  {
+    "maladie": "Grape_Esca_(black_measles)",
+    "symptomes": [
+      "Feuilles avec des nécroses inter-nervaires (rayures tigrées)",
+      "Feuilles jaunissent ou rougissent (selon la variété)",
+      "Dessèchement des baies isolées ou de grappes entières",
+      "Mort subite des ceps en été"
+    ]
+  },
+  {
+    "maladie": "Grape_leaf_blight_(Isariopsis_leaf_spot)",
+    "symptomes": [
+      "Taches angulaires et sombres sur les feuilles",
+      "Lésions entourées d'un halo jaune",
+      "Poudre blanche ou grise sur le dessous des feuilles",
+      "Défoliation prématurée de la vigne"
+    ]
+  },
+  {
+    "maladie": "Grape_healthy",
+    "symptomes": [
+      "Feuilles vertes et non tachetées",
+      "Grappes de raisins pleines et saines",
+      "Vigne avec une croissance forte",
+      "Absence de signes de stress ou de maladie"
+    ]
+  },
+  {
+    "maladie": "Orange_Haunglongbing_(Citrus_greening)",
+    "symptomes": [
+      "Feuilles avec un jaunissement asymétrique (mottling)",
+      "Petits fruits verts, déformés et amers",
+      "Chute prématurée des fruits",
+      "Mort progressive des branches et de l'arbre entier"
+    ]
+  },
+  {
+    "maladie": "Peach_bacterial_spot",
+    "symptomes": [
+      "Petites taches sombres et angulaires sur les feuilles",
+      "Trous ('shot-hole') se formant dans les feuilles",
+      "Lésions noires et suintantes sur les fruits",
+      "Chute prématurée des feuilles et des fruits"
+    ]
+  },
+  {
+    "maladie": "Peach_healthy",
+    "symptomes": [
+      "Feuilles vertes et lisses",
+      "Fruits fermes et sans défauts",
+      "Branches robustes et bonne structure de l'arbre",
+      "Pêcher avec une production abondante et saine"
+    ]
+  },
+  {
+    "maladie": "Pepper,_bell_bacterial_spot",
+    "symptomes": [
+      "Taches sombres et gorgées d'eau sur les feuilles",
+      "Centres des taches devenant bruns et nécrotiques",
+      "Fruits avec des taches verruqueuses et croûteuses",
+      "Défoliation et perte de vigueur de la plante"
+    ]
+  },
+  {
+    "maladie": "Pepper,_bell_healthy",
+    "symptomes": [
+      "Feuilles vertes et brillantes",
+      "Fruits uniformes et sans taches",
+      "Plante robuste et bien ramifiée",
+      "Absence de tout signe de maladie ou de carence"
+    ]
+  },
+  {
+    "maladie": "Potato_early_blight",
+    "symptomes": [
+      "Taches concentriques marron sur les feuilles inférieures",
+      "Halo jaune autour des taches foliaires",
+      "Taches enfoncées et irrégulières sur les tubercules",
+      "Chute prématurée du feuillage"
+    ]
+  },
+  {
+    "maladie": "Potato_late_blight",
+    "symptomes": [
+      "Grandes taches gorgées d'eau sur les feuilles et les tiges",
+      "Bordure blanche et cotonneuse visible sur le dessous des feuilles",
+      "Odeur de décomposition forte",
+      "Pourriture brune et dure des tubercules"
+    ]
+  },
+  {
+    "maladie": "Potato_healthy",
+    "symptomes": [
+      "Feuilles vertes et intactes",
+      "Tiges robustes et érigées",
+      "Tubercules fermes et sans lésions",
+      "Plante avec une croissance vigoureuse"
+    ]
+  },
+  {
+    "maladie": "Raspberry_healthy",
+    "symptomes": [
+      "Feuilles vertes et bien développées",
+      "Fruits brillants et non endommagés",
+      "Cannes (tiges) fortes et sans chancres",
+      "Rendement élevé de baies saines"
+    ]
+  },
+  {
+    "maladie": "Soybean_healthy",
+    "symptomes": [
+      "Feuilles d'un vert uniforme",
+      "Plante robuste et bien ramifiée",
+      "Gousses remplies et saines",
+      "Absence de taches ou de décolorations"
+    ]
+  },
+  {
+    "maladie": "Squash_powdery_mildew",
+    "symptomes": [
+      "Revêtement blanc poudreux sur les feuilles et les tiges",
+      "Feuilles jaunissent et brunissent",
+      "Déformation et nécrose des feuilles affectées",
+      "Croissance ralentie et fruits de mauvaise qualité"
+    ]
+  },
+  {
+    "maladie": "Strawberry_leaf_scorch",
+    "symptomes": [
+      "Petites taches pourpres irrégulières sur les feuilles",
+      "Les taches s'agrandissent et fusionnent, formant des taches rouges-brunes",
+      "Bords des feuilles semblent brûlés ou roussis",
+      "Défoliation sévère et affaiblissement de la plante"
+    ]
+  },
+  {
+    "maladie": "Strawberry_healthy",
+    "symptomes": [
+      "Feuilles vertes et brillantes",
+      "Fraises rouges et juteuses, sans défauts",
+      "Racines saines et bien développées",
+      "Plante productive et sans signe de maladie"
+    ]
+  },
+  {
+    "maladie": "Tomato_bacterial_spot",
+    "symptomes": [
+      "Petites taches sombres et gorgées d'eau sur les feuilles",
+      "Les taches évoluent en lésions nécrotiques avec un halo jaune",
+      "Taches verruqueuses et croûteuses sur les fruits",
+      "Chute des feuilles inférieures (défoliation)"
+    ]
+  },
+  {
+    "maladie": "Tomato_Early_blight",
+    "symptomes": [
+      "Taches foliaires sombres avec des anneaux concentriques (cibles)",
+      "Un halo jaune autour des taches foliaires",
+      "Lésions sombres et enfoncées sur les tiges",
+      "Chute prématurée des feuilles inférieures"
+    ]
+  },
+  {
+    "maladie": "Tomato_Late_blight",
+    "symptomes": [
+      "Grandes taches gorgées d'eau et irrégulières sur les feuilles",
+      "Moisissure blanche et cotonneuse sur le dessous des feuilles",
+      "Tiges avec des lésions brunes et des tissus en décomposition",
+      "Pourriture ferme et brune sur les fruits verts et mûrs"
+    ]
+  },
+  {
+    "maladie": "Tomato_Leaf_Mold",
+    "symptomes": [
+      "Taches jaune pâle sur le dessus des feuilles",
+      "Croissance veloutée vert-olive ou brune sur le dessous des feuilles",
+      "Feuilles se recroquevillent et jaunissent",
+      "Floraison et fructification réduites"
+    ]
+  },
+  {
+    "maladie": "Tomato_Septoria_leaf_spot",
+    "symptomes": [
+      "Petites taches rondes avec un centre gris-blanc et une bordure sombre",
+      "De minuscules points noirs (pycnides) visibles au centre des taches",
+      "Jaunissement et chute des feuilles inférieures",
+      "Propagation rapide par éclaboussures d'eau"
+    ]
+  },
+  {
+    "maladie": "Tomato_Spider_mites_Two-spotted_spider_mite",
+    "symptomes": [
+      "Petits points jaunes ou blancs sur le dessus des feuilles",
+      "Feuilles deviennent bronzées ou grisâtres",
+      "Fine toile d'araignée sur le dessous des feuilles et entre les tiges",
+      "Présence visible de minuscules acariens"
+    ]
+  },
+  {
+    "maladie": "Tomato_Target_Spot",
+    "symptomes": [
+      "Petites taches circulaires brunes avec un centre pâle et des anneaux concentriques",
+      "Halo jaune marqué autour des taches",
+      "Les taches peuvent fusionner et couvrir de grandes surfaces",
+      "Apparition de taches sur les fruits, souvent enfoncées"
+    ]
+  },
+  {
+    "maladie": "Tomato_Tomato_mosaic_virus",
+    "symptomes": [
+      "Motifs en mosaïque vert clair et foncé sur les feuilles",
+      "Feuilles déformées ou bullées",
+      "Croissance ralentie et port buissonnant de la plante",
+      "Fruits déformés ou avec des taches jaunes"
+    ]
+  },
+  {
+    "maladie": "Tomato_Tomato_Yellow_Leaf_Curl_Virus",
+    "symptomes": [
+      "Feuilles jaunes et recroquevillées vers le haut",
+      "Réduction de la taille des feuilles et de la plante",
+      "Fleurs stériles et absence de fruits",
+      "Plante avec un port raide et dressé"
+    ]
+  },
+  {
+    "maladie": "Tomato_healthy",
+    "symptomes": [
+      "Feuilles d'un vert uniforme et luxuriantes",
+      "Tiges robustes et droites",
+      "Fruits rouges et juteux, sans taches",
+      "Plante avec une croissance vigoureuse et une bonne production"
+    ]
+  }
+]

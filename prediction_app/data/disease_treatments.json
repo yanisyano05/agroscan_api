@@ -1,0 +1,374 @@
+[
+  {
+    "maladie": "Apple_scab",
+    "traitements": [
+      "Utiliser des variétés de pommiers résistantes à la tavelure.",
+      "Ramasser et détruire les feuilles et fruits tombés en automne.",
+      "Appliquer des fongicides homologués selon le calendrier de pulvérisation, surtout au printemps.",
+      "Tailler les arbres pour améliorer la circulation de l'air."
+    ]
+  },
+  {
+    "maladie": "Apple_black_rot",
+    "traitements": [
+      "Éliminer et détruire les fruits momifiés et les branches atteintes par la taille.",
+      "Pulvériser des fongicides à des moments clés (bouton rose, pleine floraison, chute des pétales).",
+      "Protéger les arbres des blessures (grêle, outils).",
+      "Assurer une bonne hygiène du verger en retirant les sources d'infection."
+    ]
+  },
+  {
+    "maladie": "Apple_cedar_apple_rust",
+    "traitements": [
+      "Éviter de planter des pommiers à proximité de cèdres (hôtes alternatifs).",
+      "Choisir des variétés de pommiers résistantes à la rouille du cèdre-pomme.",
+      "Appliquer des fongicides spécifiques au printemps, lorsque les cèdres sporulent."
+    ]
+  },
+  {
+    "maladie": "Apple_healthy",
+    "traitements": [
+      "Tailler annuellement pour maintenir une bonne structure de l'arbre et favoriser l'aération.",
+      "Assurer une fertilisation équilibrée.",
+      "Fournir un arrosage suffisant, surtout pendant les périodes sèches.",
+      "Inspecter régulièrement l'arbre pour détecter précocement les signes de maladies ou de ravageurs."
+    ]
+  },
+  {
+    "maladie": "Blueberry_healthy",
+    "traitements": [
+      "Assurer un sol acide (pH 4.5-5.5) et bien drainé, riche en matière organique.",
+      "Arroser régulièrement pour maintenir le sol humide, surtout pendant la fructification.",
+      "Appliquer un engrais spécifique pour myrtilles (à base d'azote ammoniacal).",
+      "Tailler les buissons annuellement pour favoriser la production de fruits et la vigueur."
+    ]
+  },
+  {
+    "maladie": "Cherry_(sour)_powdery_mildew",
+    "traitements": [
+      "Appliquer des fongicides à base de soufre, de bicarbonate de potassium ou autres produits homologués.",
+      "Améliorer la circulation de l'air autour des arbres par une taille appropriée.",
+      "Éliminer et détruire les parties de plantes gravement infectées.",
+      "Éviter l'arrosage par aspersion."
+    ]
+  },
+  {
+    "maladie": "Cherry_(sour)_healthy",
+    "traitements": [
+      "Planter dans un sol bien drainé et riche en matière organique.",
+      "Tailler pour maintenir la forme, la vigueur et la production de fruits.",
+      "Surveiller et protéger contre les ravageurs courants comme la mouche de la cerise et les pucerons.",
+      "Maintenir un niveau d'humidité constant, surtout pendant la formation des fruits."
+    ]
+  },
+  {
+    "maladie": "Corn_(maize)_Cercospora_leaf_spot_Gray_leaf_spot",
+    "traitements": [
+      "Utiliser des variétés de maïs résistantes à la cercosporiose et à la tache grise.",
+      "Pratiquer la rotation des cultures avec des espèces non hôtes pendant au moins deux ans.",
+      "Enfouir les résidus de culture par le labour pour réduire l'inoculum.",
+      "Appliquer des fongicides foliaires si la pression de la maladie est élevée et justifie le traitement."
+    ]
+  },
+  {
+    "maladie": "Corn_(maize)_common_rust_",
+    "traitements": [
+      "Utiliser des variétés de maïs résistantes à la rouille commune.",
+      "Appliquer des fongicides foliaires en cas d'épidémie sévère.",
+      "Assurer une nutrition équilibrée des plantes pour renforcer leur résistance.",
+      "Bien gérer les résidus de récolte (labour) pour réduire l'inoculum."
+    ]
+  },
+  {
+    "maladie": "Corn_(maize)_northern_leaf_blight",
+    "traitements": [
+      "Utiliser des variétés de maïs résistantes ou tolérantes à la brûlure nordique.",
+      "Pratiquer une rotation des cultures avec des espèces non céréalières.",
+      "Enfouir les résidus de culture infectés par le labour profond après la récolte.",
+      "Envisager des applications de fongicides foliaires en cas de forte pression."
+    ]
+  },
+  {
+    "maladie": "Corn_(maize)_healthy",
+    "traitements": [
+      "Planter des variétés de maïs adaptées aux conditions climatiques et au sol de votre région.",
+      "Fournir une fertilisation adéquate, notamment en azote, phosphore et potassium.",
+      "Assurer un apport en eau suffisant et régulier, surtout pendant les phases critiques de croissance.",
+      "Inspecter régulièrement les plants pour détecter précocement les signes de maladies ou d'infestations de ravageurs."
+    ]
+  },
+  {
+    "maladie": "Grape_black_rot",
+    "traitements": [
+      "Éliminer et détruire les sarments, feuilles et fruits momifiés infectés en hiver.",
+      "Appliquer des fongicides préventifs selon un calendrier précis, surtout avant et après la floraison.",
+      "Assurer une bonne aération de la canopée par une taille appropriée et l'enlèvement des feuilles.",
+      "Éviter les blessures aux baies."
+    ]
+  },
+  {
+    "maladie": "Grape_Esca_(black_measles)",
+    "traitements": [
+      "Supprimer et détruire les parties de vigne atteintes (bois mort, bras infectés).",
+      "Désinfecter scrupuleusement les outils de taille entre chaque plante.",
+      "Appliquer des produits de cicatrisation sur les grosses plaies de taille.",
+      "Maintenir une bonne vigueur de la vigne par une fertilisation et un arrosage adaptés."
+    ]
+  },
+  {
+    "maladie": "Grape_leaf_blight_(Isariopsis_leaf_spot)",
+    "traitements": [
+      "Ramasser et éliminer les feuilles infectées tombées au sol.",
+      "Appliquer des fongicides en cas de besoin, en particulier après des périodes pluvieuses et humides.",
+      "Améliorer la circulation de l'air au sein de la vigne."
+    ]
+  },
+  {
+    "maladie": "Grape_healthy",
+    "traitements": [
+      "Tailler la vigne annuellement pour gérer la production, la forme et la santé.",
+      "Fournir un support adéquat (treille, palissage).",
+      "Arroser régulièrement pendant les périodes sèches.",
+      "Surveiller activement la vigne pour détecter les signes précoces de maladies et de ravageurs."
+    ]
+  },
+  {
+    "maladie": "Orange_Haunglongbing_(Citrus_greening)",
+    "traitements": [
+      "Éliminer et détruire les arbres infectés immédiatement pour éviter la propagation.",
+      "Mettre en place un contrôle rigoureux du psylle asiatique des agrumes (insecte vecteur).",
+      "Utiliser uniquement des plants d'agrumes certifiés et exempts de maladie.",
+      "Mettre en quarantaine les nouvelles plantes introduites dans le verger."
+    ]
+  },
+  {
+    "maladie": "Orange_healthy",
+    "traitements": [
+      "Planter dans un sol bien drainé et exposé au plein soleil.",
+      "Fertiliser spécifiquement pour les agrumes avec des engrais équilibrés.",
+      "Arroser régulièrement, en particulier pendant les périodes de sécheresse et de fructification.",
+      "Surveiller et gérer les ravageurs communs des agrumes (pucerons, cochenilles, mineuse des feuilles)."
+    ]
+  },
+  {
+    "maladie": "Peach_bacterial_spot",
+    "traitements": [
+      "Utiliser des variétés de pêchers résistantes ou tolérantes si disponibles.",
+      "Appliquer des pulvérisations à base de cuivre en période de dormance et juste avant la floraison.",
+      "Éviter les tailles excessives et les blessures.",
+      "Éliminer et détruire les fruits et branches infectés.",
+      "Désinfecter les outils de taille."
+    ]
+  },
+  {
+    "maladie": "Peach_healthy",
+    "traitements": [
+      "Tailler en période de dormance pour maintenir la productivité et la circulation de l'air.",
+      "Apporter une fertilisation équilibrée pour soutenir la croissance et la fructification.",
+      "Arroser régulièrement, surtout pendant le développement des fruits.",
+      "Surveiller les maladies fongiques (cloques, rouille) et les ravageurs (pucerons, vers de la pêche)."
+    ]
+  },
+  {
+    "maladie": "Pepper,_bell_bacterial_spot",
+    "traitements": [
+      "Utiliser des semences et des plants certifiés et exempts de maladies.",
+      "Appliquer des pulvérisations à base de cuivre ou des produits biologiques homologués.",
+      "Éviter de manipuler les plantes lorsque les feuilles sont humides.",
+      "Éliminer les plantes gravement infectées du jardin.",
+      "Désinfecter les outils de jardinage après chaque utilisation."
+    ]
+  },
+  {
+    "maladie": "Pepper,_bell_healthy",
+    "traitements": [
+      "Planter dans un sol bien drainé, riche en matière organique et exposé au plein soleil.",
+      "Arroser régulièrement au pied des plantes pour maintenir une humidité constante du sol.",
+      "Fournir un support (tuteur, cage) pour les plantes chargées de fruits.",
+      "Fertiliser de manière équilibrée pour favoriser une croissance saine."
+    ]
+  },
+  {
+    "maladie": "Potato_early_blight",
+    "traitements": [
+      "Appliquer un fongicide systémique ou de contact de manière préventive ou dès les premiers symptômes.",
+      "Enlever et détruire les feuilles touchées pour réduire la source d'inoculum.",
+      "Maintenir le sol propre autour des plantes (sans débris végétaux).",
+      "Favoriser une bonne circulation de l'air entre les plants par un espacement adéquat.",
+      "Pratiquer la rotation des cultures avec des plantes non hôtes."
+    ]
+  },
+  {
+    "maladie": "Potato_late_blight",
+    "traitements": [
+      "Appliquer des fongicides préventifs ou curatifs dès que les conditions sont favorables.",
+      "Détruire les plants de pommes de terre 'volontaires' (volunteers) et les résidus de récolte.",
+      "Assurer un buttage suffisant pour protéger les tubercules de la contamination par les spores du sol.",
+      "Éviter les conditions de forte humidité prolongée et de brouillard.",
+      "Utiliser des variétés de pommes de terre résistantes si disponibles."
+    ]
+  },
+  {
+    "maladie": "Potato_healthy",
+    "traitements": [
+      "Assurer une rotation des cultures de 3-4 ans pour éviter l'accumulation de pathogènes dans le sol.",
+      "Planter des tubercules-semences sains et certifiés.",
+      "Fournir un arrosage régulier et suffisant, mais éviter d'arroser les feuilles.",
+      "Fertiliser de manière équilibrée, en évitant l'excès d'azote.",
+      "Contrôler les adventices (mauvaises herbes)."
+    ]
+  },
+  {
+    "maladie": "Raspberry_healthy",
+    "traitements": [
+      "Planter des framboisiers dans un sol bien drainé et ensoleillé.",
+      "Tailler régulièrement pour éliminer les cannes fructifères après la récolte et favoriser de nouvelles pousses.",
+      "Assurer un arrosage constant, surtout pendant le développement des fruits.",
+      "Surveiller les ravageurs et maladies spécifiques aux framboisiers, comme la drosophile à ailes tachetées."
+    ]
+  },
+  {
+    "maladie": "Soybean_healthy",
+    "traitements": [
+      "Pratiquer une rotation des cultures pour éviter l'accumulation de pathogènes du sol.",
+      "Utiliser des semences certifiées et traitées.",
+      "Maintenir une bonne fertilité du sol et un drainage adéquat.",
+      "Inspecter régulièrement les plants pour les signes de maladies et de ravageurs."
+    ]
+  },
+  {
+    "maladie": "Squash_powdery_mildew",
+    "traitements": [
+      "Appliquer des fongicides à base de soufre, de bicarbonate de potassium ou d'huiles horticoles.",
+      "Éliminer et détruire les feuilles fortement infectées.",
+      "Améliorer la circulation de l'air en espaçant les plants et en taillant les feuilles les plus anciennes.",
+      "Choisir des variétés de courges résistantes à l'oïdium."
+    ]
+  },
+  {
+    "maladie": "Squash_healthy",
+    "traitements": [
+      "Planter dans un sol riche et bien drainé, avec un ensoleillement suffisant.",
+      "Arroser régulièrement au pied, en évitant de mouiller le feuillage.",
+      "Fournir un compost ou un engrais équilibré.",
+      "Tuteurer les variétés grimpantes pour améliorer l'aération et l'accès à la lumière."
+    ]
+  },
+  {
+    "maladie": "Strawberry_leaf_scorch",
+    "traitements": [
+      "Utiliser des variétés de fraisiers résistantes si disponibles.",
+      "Appliquer des fongicides spécifiques si l'infection est grave et justifiée.",
+      "Enlever et détruire les feuilles infectées.",
+      "Améliorer la circulation de l'air autour des plants."
+    ]
+  },
+  {
+    "maladie": "Strawberry_healthy",
+    "traitements": [
+      "Planter dans un sol bien drainé et riche en matière organique et exposé au soleil.",
+      "Arroser régulièrement et au pied des plantes, surtout pendant la fructification.",
+      "Appliquer un paillis organique pour retenir l'humidité du sol et contrôler les mauvaises herbes.",
+      "Rajeunir les plants tous les 3-4 ans en replantant des stolons sains."
+    ]
+  },
+  {
+    "maladie": "Tomato_bacterial_spot",
+    "traitements": [
+      "Utiliser des semences certifiées et des plants sains.",
+      "Appliquer des pulvérisations à base de cuivre ou des produits biologiques homologués.",
+      "Éviter de manipuler les plantes lorsque les feuilles sont humides.",
+      "Éliminer et détruire les plantes ou parties de plantes gravement infectées.",
+      "Désinfecter les outils de jardinage après chaque utilisation."
+    ]
+  },
+  {
+    "maladie": "Tomato_Early_blight",
+    "traitements": [
+      "Appliquer un fongicide préventif ou curatif dès les premiers signes.",
+      "Enlever et détruire les feuilles inférieures et les parties touchées.",
+      "Maintenir le sol propre autour des plants et sur les tuteurs.",
+      "Favoriser une bonne circulation de l'air par l'espacement et la taille.",
+      "Pratiquer une rotation des cultures de 2-3 ans avec des cultures non solanacées."
+    ]
+  },
+  {
+    "maladie": "Tomato_Late_blight",
+    "traitements": [
+      "Utiliser un fongicide à base de cuivre ou un fongicide systémique homologué de manière préventive ou dès les premiers symptômes.",
+      "Éviter l'humidité excessive du feuillage en arrosant à la base des plantes.",
+      "Assurer une bonne circulation de l'air par un espacement adéquat et la taille des feuilles inférieures.",
+      "Supprimer et détruire rapidement les feuilles et plantes infectées pour limiter la propagation.",
+      "Utiliser des variétés résistantes à la maladie si disponibles."
+    ]
+  },
+  {
+    "maladie": "Tomato_Leaf_Mold",
+    "traitements": [
+      "Améliorer la ventilation dans les serres ou entre les plantes en plein air (taille, espacement).",
+      "Réduire l'humidité relative de l'air, surtout la nuit.",
+      "Utiliser des fongicides à base de bicarbonate de potassium ou de soufre, ou d'autres fongicides spécifiques homologués.",
+      "Supprimer les feuilles inférieures infectées.",
+      "Choisir des variétés de tomates résistantes à la moisissure des feuilles."
+    ]
+  },
+  {
+    "maladie": "Tomato_Septoria_leaf_spot",
+    "traitements": [
+      "Pulvériser des fongicides à base de cuivre ou de chlorothalonil.",
+      "Éliminer et détruire les débris végétaux infectés (feuilles tombées).",
+      "Arroser au pied des plantes pour éviter de mouiller le feuillage.",
+      "Pratiquer la rotation des cultures.",
+      "Assurer un bon espacement pour favoriser la circulation de l'air."
+    ]
+  },
+  {
+    "maladie": "Tomato_Spider_mites_Two-spotted_spider_mite",
+    "traitements": [
+      "Introduire des acariens prédateurs (phytoseiulus persimilis).",
+      "Appliquer des acaricides spécifiques en cas de forte infestation (utiliser en rotation).",
+      "Doucher régulièrement les feuilles avec de l'eau (particulièrement le dessous) pour déloger les acariens.",
+      "Maintenir une bonne humidité ambiante (les acariens n'aiment pas l'humidité)."
+    ]
+  },
+  {
+    "maladie": "Tomato_Target_Spot",
+    "traitements": [
+      "Utiliser des fongicides en application préventive ou curative.",
+      "Éliminer les feuilles et débris végétaux infectés.",
+      "Arroser au pied des plantes pour réduire l'humidité foliaire.",
+      "Assurer une bonne circulation de l'air et un espacement adéquat.",
+      "Pratiquer la rotation des cultures."
+    ]
+  },
+  {
+    "maladie": "Tomato_Tomato_mosaic_virus",
+    "traitements": [
+      "Supprimer et détruire les plantes infectées immédiatement pour éviter la propagation.",
+      "Désinfecter tous les outils de jardinage, les mains et les équipements régulièrement.",
+      "Lutter contre les insectes vecteurs (pucerons, aleurodes).",
+      "Ne pas fumer près des plantes et se laver soigneusement les mains après avoir manipulé des produits du tabac.",
+      "Utiliser des variétés de tomates résistantes au TMV si disponibles."
+    ]
+  },
+  {
+    "maladie": "Tomato_Tomato_Yellow_Leaf_Curl_Virus",
+    "traitements": [
+      "Lutter rigoureusement contre les aleurodes (mouches blanches), principaux vecteurs du virus.",
+      "Éliminer et détruire les plantes infectées dès l'apparition des symptômes.",
+      "Utiliser des variétés de tomates résistantes au TYLCV.",
+      "Installer des filets anti-insectes ou des voiles de forçage.",
+      "Détruire les adventices (mauvaises herbes) qui peuvent servir d'hôtes."
+    ]
+  },
+  {
+    "maladie": "Tomato_healthy",
+    "traitements": [
+      "Maintenir un arrosage régulier et adéquat au pied de la plante.",
+      "Fournir une fertilisation équilibrée.",
+      "Assurer un bon ensoleillement (au moins 6-8 heures par jour).",
+      "Tailler régulièrement pour favoriser la circulation de l'air et la production de fruits.",
+      "Inspecter fréquemment les plants pour détecter tout signe précoce de maladie ou de ravageur."
+    ]
+  }
+]

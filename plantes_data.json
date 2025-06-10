@@ -1,0 +1,128 @@
+[
+  {
+    "id": "23",
+    "nom": "Pommier",
+    "image": "plantes/Pommier.jpg",
+    "categorie_id": "16",
+    "utilisateur_id": "11",
+    "chimical_name": "Malus domestica",
+    "description": "Le pommier est un arbre fruitier caduc de la famille des Rosacées, largement cultivé pour ses fruits comestibles, les pommes. Il existe des milliers de variétés, offrant une grande diversité de goûts et de textures."
+  },
+  {
+    "id": "24",
+    "nom": "Cerisier",
+    "image": "plantes/cerisier-banner.jpg",
+    "categorie_id": "16",
+    "utilisateur_id": "11",
+    "chimical_name": "Prunus avium",
+    "description": "Le cerisier, arbre à floraison spectaculaire au printemps, produit des drupes juteuses et sucrées appelées cerises. C'est un arbre apprécié tant pour ses fruits que pour son esthétique ornementale."
+  },
+  {
+    "id": "25",
+    "nom": "Pêcher",
+    "image": "plantes/que-planter-pied-pecher-AdobeStock_526121098.jpg",
+    "categorie_id": "16",
+    "utilisateur_id": "11",
+    "chimical_name": "Prunus persica",
+    "description": "Le pêcher est un arbre fruitier originaire de Chine, célèbre pour ses pêches charnues et parfumées. Il préfère les climats tempérés et ensoleillés pour une bonne fructification."
+  },
+  {
+    "id": "26",
+    "nom": "Oranger",
+    "image": "plantes/oranger-vert.webp",
+    "categorie_id": "16",
+    "utilisateur_id": "11",
+    "chimical_name": "Citrus sinensis",
+    "description": "L'oranger est un agrume subtropical, cultivé pour ses fruits, les oranges, riches en vitamine C. C'est un arbre persistant, souvent utilisé dans les jardins méditerranéens."
+  },
+  {
+    "id": "27",
+    "nom": "Maïs",
+    "image": "plantes/P2.jpg",
+    "categorie_id": "17",
+    "utilisateur_id": "11",
+    "chimical_name": "Zea mays",
+    "description": "Le maïs est une céréale majeure, cultivée mondialement pour ses grains utilisés en alimentation humaine (farine, pop-corn) et animale, ainsi que pour la production de biocarburants. C'est une plante annuelle de la famille des graminées."
+  },
+  {
+    "id": "28",
+    "nom": "Vigne",
+    "image": "plantes/e4d6d9c2c659b7821f642c0966f2936b.jpg",
+    "categorie_id": "18",
+    "utilisateur_id": "11",
+    "chimical_name": "Vitis vinifera",
+    "description": "La vigne est une plante grimpante ligneuse, cultivée pour ses grappes de raisins. Elle est emblématique de nombreuses régions viticoles et sert à produire du vin, du jus ou des fruits de table."
+  },
+  {
+    "id": "29",
+    "nom": "Poivron",
+    "image": "plantes/plants-poivrons-fm210820-624.jpg",
+    "categorie_id": "19",
+    "utilisateur_id": "11",
+    "chimical_name": "Capsicum annuum",
+    "description": "Le poivron est un légume-fruit de la famille des Solanacées, très apprécié en cuisine pour ses saveurs douces ou piquantes et ses couleurs variées. Il est riche en vitamines et antioxydants."
+  },
+  {
+    "id": "30",
+    "nom": "Pomme de terre",
+    "image": "plantes/Pomme-de-terre.jpg",
+    "categorie_id": "19",
+    "utilisateur_id": "11",
+    "chimical_name": "Solanum tuberosum",
+    "description": "La pomme de terre est un tubercule comestible, base de l'alimentation dans de nombreuses cultures mondiales. C'est une plante herbacée vivace, cultivée comme annuelle."
+  },
+  {
+    "id": "31",
+    "nom": "Courge",
+    "image": "plantes/640px-Courge.jpg",
+    "categorie_id": "19",
+    "utilisateur_id": "11",
+    "chimical_name": "Cucurbita",
+    "description": "Les courges désignent plusieurs espèces de plantes de la famille des Cucurbitacées, produisant des fruits très variés en forme, taille et couleur. Elles sont consommées comme légumes ou utilisées à des fins décoratives."
+  },
+  {
+    "id": "32",
+    "nom": "Tomate",
+    "image": "plantes/shutterstock_608565305.jpg",
+    "categorie_id": "19",
+    "utilisateur_id": "11",
+    "chimical_name": "Solanum lycopersicum",
+    "description": "La tomate est un fruit consommé comme légume, originaire des Andes. Sa polyvalence en cuisine et sa richesse en nutriments en font l'un des aliments les plus populaires au monde."
+  },
+  {
+    "id": "33",
+    "nom": "Fraisier",
+    "image": "plantes/image.webp",
+    "categorie_id": "20",
+    "utilisateur_id": "11",
+    "chimical_name": "Fragaria × ananassa",
+    "description": "Le fraisier est une plante herbacée vivace cultivée pour ses fruits rouges et sucrés, les fraises. Il est apprécié pour sa facilité de culture et sa production abondante."
+  },
+  {
+    "id": "34",
+    "nom": "Framboisier",
+    "image": "plantes/shutterstock_1750174247-scaled.jpg",
+    "categorie_id": "20",
+    "utilisateur_id": "11",
+    "chimical_name": "Rubus idaeus",
+    "description": "Le framboisier est un arbuste produisant des baies rouges, les framboises, reconnues pour leur saveur délicate et parfumée. Il s'adapte bien aux climats tempérés."
+  },
+  {
+    "id": "35",
+    "nom": "Myrtillier",
+    "image": "plantes/blueberry_heidelbeere.jpg",
+    "categorie_id": "20",
+    "utilisateur_id": "11",
+    "chimical_name": "Vaccinium myrtillus",
+    "description": "Le myrtillier est un arbuste qui produit des petites baies bleues foncées, les myrtilles. Elles sont célèbres pour leurs propriétés antioxydantes et leur saveur légèrement acidulée."
+  },
+  {
+    "id": "36",
+    "nom": "Soja",
+    "image": "plantes/Plante_de_Soja_-_Feuilles_et_fruits.jpg",
+    "categorie_id": "21",
+    "utilisateur_id": "11",
+    "chimical_name": "Glycine max",
+    "description": "Le soja est une légumineuse majeure, cultivée pour ses graines riches en protéines et en huile. Il est à la base de nombreux produits alimentaires et est une culture essentielle à l'échelle mondiale."
+  }
+]

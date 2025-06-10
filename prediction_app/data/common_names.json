@@ -1,0 +1,158 @@
+[
+  {
+    "maladie": "Apple_scab",
+    "nom_commun": "Tavelure du pommier"
+  },
+  {
+    "maladie": "Apple_black_rot",
+    "nom_commun": "Pourriture noire du pommier"
+  },
+  {
+    "maladie": "Apple_cedar_apple_rust",
+    "nom_commun": "Rouille du pommier et du cèdre"
+  },
+  {
+    "maladie": "Apple_healthy",
+    "nom_commun": "Pommier sain"
+  },
+  {
+    "maladie": "Background_without_diseases",
+    "nom_commun": "Fond sans maladie"
+  },
+  {
+    "maladie": "Blueberry_healthy",
+    "nom_commun": "Myrtillier sain"
+  },
+  {
+    "maladie": "Cherry_(sour)_powdery_mildew",
+    "nom_commun": "Oïdium du cerisier (acide)"
+  },
+  {
+    "maladie": "Cherry_(sour)_healthy",
+    "nom_commun": "Cerisier (acide) sain"
+  },
+  {
+    "maladie": "Corn_(maize)_Cercospora_leaf_spot_Gray_leaf_spot",
+    "nom_commun": "Cercosporiose du maïs / Tache grise du maïs"
+  },
+  {
+    "maladie": "Corn_(maize)_common_rust_",
+    "nom_commun": "Rouille commune du maïs"
+  },
+  {
+    "maladie": "Corn_(maize)_northern_leaf_blight",
+    "nom_commun": "Mildiou nordique du maïs"
+  },
+  {
+    "maladie": "Corn_(maize)_healthy",
+    "nom_commun": "Maïs sain"
+  },
+  {
+    "maladie": "Grape_black_rot",
+    "nom_commun": "Pourriture noire de la vigne"
+  },
+  {
+    "maladie": "Grape_Esca_(black_measles)",
+    "nom_commun": "Esca de la vigne"
+  },
+  {
+    "maladie": "Grape_leaf_blight_(Isariopsis_leaf_spot)",
+    "nom_commun": "Brûlure foliaire de la vigne (Isariopsis)"
+  },
+  {
+    "maladie": "Grape_healthy",
+    "nom_commun": "Vigne saine"
+  },
+  {
+    "maladie": "Orange_Haunglongbing_(Citrus_greening)",
+    "nom_commun": "Huanglongbing (HLB) / Greening des agrumes"
+  },
+  {
+    "maladie": "Peach_bacterial_spot",
+    "nom_commun": "Tache bactérienne du pêcher"
+  },
+  {
+    "maladie": "Peach_healthy",
+    "nom_commun": "Pêcher sain"
+  },
+  {
+    "maladie": "Pepper,_bell_bacterial_spot",
+    "nom_commun": "Tache bactérienne du poivron"
+  },
+  {
+    "maladie": "Pepper,_bell_healthy",
+    "nom_commun": "Poivron sain"
+  },
+  {
+    "maladie": "Potato_early_blight",
+    "nom_commun": "Mildiou précoce de la pomme de terre"
+  },
+  {
+    "maladie": "Potato_late_blight",
+    "nom_commun": "Mildiou tardif de la pomme de terre"
+  },
+  {
+    "maladie": "Potato_healthy",
+    "nom_commun": "Pomme de terre saine"
+  },
+  {
+    "maladie": "Raspberry_healthy",
+    "nom_commun": "Framboisier sain"
+  },
+  {
+    "maladie": "Soybean_healthy",
+    "nom_commun": "Soja sain"
+  },
+  {
+    "maladie": "Squash_powdery_mildew",
+    "nom_commun": "Oïdium de la courge"
+  },
+  {
+    "maladie": "Strawberry_leaf_scorch",
+    "nom_commun": "Brûlure foliaire du fraisier"
+  },
+  {
+    "maladie": "Strawberry_healthy",
+    "nom_commun": "Fraisier sain"
+  },
+  {
+    "maladie": "Tomato_bacterial_spot",
+    "nom_commun": "Tache bactérienne de la tomate"
+  },
+  {
+    "maladie": "Tomato_Early_blight",
+    "nom_commun": "Mildiou précoce de la tomate"
+  },
+  {
+    "maladie": "Tomato_Late_blight",
+    "nom_commun": "Mildiou tardif de la tomate"
+  },
+  {
+    "maladie": "Tomato_Leaf_Mold",
+    "nom_commun": "Cladosporiose de la tomate"
+  },
+  {
+    "maladie": "Tomato_Septoria_leaf_spot",
+    "nom_commun": "Septoriose de la tomate"
+  },
+  {
+    "maladie": "Tomato_Spider_mites_Two-spotted_spider_mite",
+    "nom_commun": "Tétranyques à deux points de la tomate"
+  },
+    {
+    "maladie": "Tomato_Target_Spot",
+    "nom_commun": "Tache cible de la tomate"
+  },
+  {
+    "maladie": "Tomato_Tomato_mosaic_virus",
+    "nom_commun": "Virus de la mosaïque de la tomate"
+  },
+  {
+    "maladie": "Tomato_Tomato_Yellow_Leaf_Curl_Virus",
+    "nom_commun": "Virus de l'enroulement jaune des feuilles de tomate"
+  },
+  {
+    "maladie": "Tomato_healthy",
+    "nom_commun": "Tomate saine"
+  }
+]

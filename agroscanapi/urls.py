@@ -13,5 +13,7 @@ urlpatterns = [
     path('api/predictions/', include('prediction_app.urls')),
     path('api/plant-images/', include('plantimage_app.urls')),
     path('api/treatments/', include('treatment_app.urls')),
+    path('api/weather/', include('weather.urls')),
+    path('', include('scan_app.urls')),
 ] + static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
 
