@@ -1,0 +1,29 @@
+# Next.js
+.next/
+out/
+build/
+
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Playwright
+.playwright-mcp/
+agroscan-*.png
+page-*.yml
+console-*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.tsbuildinfo
+
+.claude 
+CLAUDE.md
