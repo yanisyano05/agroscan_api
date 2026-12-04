@@ -3,6 +3,20 @@
 Application de détection de maladies des plantes par intelligence artificielle.
 Architecture Django REST Framework (backend) + Next.js (landing page).
 
+> ### ⚠️ Deux choses à corriger avant de reprendre ce dépôt
+>
+> **`db.sqlite3` est versionné.** Le fichier est suivi par git et donc public. Il contient
+> quatre comptes dans `auth_app_user`, dont un superutilisateur, avec leurs empreintes de
+> mot de passe `pbkdf2_sha256`. Les adresses sont en `@example.com`, donc aucune donnée
+> personnelle réelle n'est exposée, mais une empreinte publiée se casse hors ligne à loisir :
+> si ce mot de passe sert ailleurs, il est à changer. À retirer du suivi
+> (`git rm --cached db.sqlite3`) et à ajouter au `.gitignore`, qui couvre déjà `.env` mais
+> pas les bases. Le fichier restera dans l'historique tant que celui-ci n'est pas réécrit.
+>
+> **Le moteur de base de données annoncé ne correspond pas au dépôt.** `settings.py`
+> configure MySQL (`agroscan_db` sur `localhost:3306`, utilisateur `root` sans mot de passe)
+> alors qu'un `db.sqlite3` traîne à la racine. L'un des deux est un reste.
+
 ---
 
 ## Stack technique
